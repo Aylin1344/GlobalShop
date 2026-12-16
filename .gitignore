@@ -1,23 +1,32 @@
+# Java
+*.class
+*.jar
+target/
+build/
+out/
+dist/
 
-# Credenciales y configuraciones privadas
+# IDE
+.idea/
+.vscode/
+nbproject/private/
+
+# Credenciales
 .env
 .env.*
 *.pem
 *.key
+*.jks
 *.p12
-*.sso
-wallet/
-credentials/
 
-# Archivos temporales
+# Logs
 *.log
-*.tmp
-*.bak
 
-# Entornos de desarrollo
-.idea/
-.vscode/
+# Datos generados por Hadoop
+hadoop/dfs/
+hadoop/output/
+hadoop/resultados/
 
-# Archivos del sistema
+# Sistema operativo
 .DS_Store
 Thumbs.db
