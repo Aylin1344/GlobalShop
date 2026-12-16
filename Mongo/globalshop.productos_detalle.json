@@ -1,0 +1,296 @@
+[{
+  "_id": {
+    "$oid": "6b071f5eacbbcb46d823f9da"
+  },
+  "nombre": "Laptop Dell XPS 13",
+  "sku": "LAP-DELL-XPS13",
+  "categoria": "Laptop",
+  "precio": 4500,
+  "atributos": {
+    "linea": "XPS 13",
+    "tipo_producto": "Computadora portátil"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b071f5eacbbcb46d823f9db"
+  },
+  "nombre": "Monitor LG 27 UltraGear",
+  "sku": "MON-LG-27",
+  "categoria": "Monitor",
+  "precio": 1200,
+  "atributos": {
+    "tamano_pulgadas": 27,
+    "linea": "UltraGear"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b071f5eacbbcb46d823f9dc"
+  },
+  "nombre": "Teclado Logitech MX Keys",
+  "sku": "TECL-LOGI-MX",
+  "categoria": "Teclado",
+  "precio": 450,
+  "atributos": {
+    "linea": "MX Keys",
+    "tipo_producto": "Periférico de entrada"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd2"
+  },
+  "nombre": "MacBook Air M2",
+  "sku": "LAP-APPL-AIRM2",
+  "categoria": "Laptop",
+  "precio": 5200,
+  "atributos": {
+    "linea": "MacBook Air",
+    "tipo_producto": "Computadora portátil",
+    "chip": "M2",
+    "ram_gb": 8
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd3"
+  },
+  "nombre": "Monitor Dell UltraSharp 32 4K",
+  "sku": "MON-DELL-32K",
+  "categoria": "Monitor",
+  "precio": 2400,
+  "atributos": {
+    "tamano_pulgadas": 32,
+    "linea": "UltraSharp",
+    "resolucion": "4K"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd4"
+  },
+  "nombre": "Teclado Redragon Kumara",
+  "sku": "TECL-REDR-KUM",
+  "categoria": "Teclado",
+  "precio": 180,
+  "atributos": {
+    "linea": "Kumara",
+    "tipo_producto": "Periférico de entrada",
+    "mecanico": true,
+    "retroiluminado": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd5"
+  },
+  "nombre": "Mouse Razer DeathAdder V3",
+  "sku": "MOU-RAZE-DAV3",
+  "categoria": "Mouse",
+  "precio": 320,
+  "atributos": {
+    "linea": "DeathAdder",
+    "dpi_maximo": 30000,
+    "gamer": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd6"
+  },
+  "nombre": "Disco Duro Externo Seagate 2TB",
+  "sku": "HDD-SEAG-2TB",
+  "categoria": "Almacenamiento",
+  "precio": 290,
+  "atributos": {
+    "capacidad_gb": 2000,
+    "interfaz": "USB 3.0",
+    "portatil": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd7"
+  },
+  "nombre": "Parlantes Logitech Z313",
+  "sku": "PAR-LOGI-Z313",
+  "categoria": "Audio",
+  "precio": 220,
+  "atributos": {
+    "linea": "Z313",
+    "potencia_w": 25,
+    "canales": "2.1"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd8"
+  },
+  "nombre": "Impresora HP DeskJet 2775",
+  "sku": "IMP-HP-2775",
+  "categoria": "Impresora",
+  "precio": 450,
+  "atributos": {
+    "linea": "DeskJet",
+    "wifi": true,
+    "multifuncional": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbc185a0e551ffd27dd9"
+  },
+  "nombre": "Tablet Samsung Galaxy Tab A9",
+  "sku": "TAB-SAMS-A9",
+  "categoria": "Tablet",
+  "precio": 850,
+  "atributos": {
+    "linea": "Galaxy Tab",
+    "pantalla_pulgadas": 8.7,
+    "almacenamiento_gb": 64
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d50b"
+  },
+  "nombre": "Laptop HP Pavilion 15",
+  "sku": "LAP-HP-PAV15",
+  "categoria": "Laptop",
+  "precio": 3200,
+  "atributos": {
+    "linea": "Pavilion",
+    "tipo_producto": "Computadora portátil",
+    "ram_gb": 16,
+    "procesador": "Intel Core i5"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d50c"
+  },
+  "nombre": "Laptop ASUS ROG Strix G16",
+  "sku": "LAP-ASUS-ROG16",
+  "categoria": "Laptop",
+  "precio": 6500,
+  "atributos": {
+    "linea": "ROG Strix",
+    "tipo_producto": "Computadora portátil",
+    "gamer": true,
+    "gpu": "RTX 4060"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d50d"
+  },
+  "nombre": "Monitor ASUS TUF Gaming 27 165Hz",
+  "sku": "MON-ASUS-TUF27",
+  "categoria": "Monitor",
+  "precio": 1500,
+  "atributos": {
+    "tamano_pulgadas": 27,
+    "linea": "TUF Gaming",
+    "tasa_refresco_hz": 165
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d50e"
+  },
+  "nombre": "Teclado Corsair K70 RGB",
+  "sku": "TECL-CORS-K70",
+  "categoria": "Teclado",
+  "precio": 650,
+  "atributos": {
+    "linea": "K70",
+    "tipo_producto": "Periférico de entrada",
+    "mecanico": true,
+    "rgb": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d50f"
+  },
+  "nombre": "Mouse Logitech G502 Hero",
+  "sku": "MOU-LOGI-G502",
+  "categoria": "Mouse",
+  "precio": 280,
+  "atributos": {
+    "linea": "G502",
+    "dpi_maximo": 25600,
+    "gamer": true,
+    "botones": 11
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d510"
+  },
+  "nombre": "Audífonos HyperX Cloud II",
+  "sku": "AUR-HYPX-CL2",
+  "categoria": "Audio",
+  "precio": 420,
+  "atributos": {
+    "linea": "Cloud II",
+    "microfono": true,
+    "sonido_virtual": "7.1"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d511"
+  },
+  "nombre": "Router TP-Link Archer AX55",
+  "sku": "ROU-TPLK-AX55",
+  "categoria": "Redes",
+  "precio": 390,
+  "atributos": {
+    "linea": "Archer",
+    "wifi": "Wi-Fi 6",
+    "velocidad_mbps": 3000
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d512"
+  },
+  "nombre": "Memoria USB SanDisk 128GB",
+  "sku": "USB-SAND-128",
+  "categoria": "Almacenamiento",
+  "precio": 55,
+  "atributos": {
+    "capacidad_gb": 128,
+    "interfaz": "USB 3.2"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d513"
+  },
+  "nombre": "Silla Gamer Cougar Armor One",
+  "sku": "SIL-COUG-ARM1",
+  "categoria": "Muebles",
+  "precio": 980,
+  "atributos": {
+    "linea": "Armor One",
+    "reclinable": true,
+    "peso_max_kg": 120
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc5fe223bf1cc114d514"
+  },
+  "nombre": "Hub USB-C Anker 7 en 1",
+  "sku": "HUB-ANKR-7N1",
+  "categoria": "Accesorios",
+  "precio": 190,
+  "atributos": {
+    "puertos": 7,
+    "hdmi_4k": true,
+    "carga_pd_w": 85
+  }
+}]

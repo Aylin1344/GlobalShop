@@ -1,0 +1,288 @@
+[{
+  "_id": {
+    "$oid": "6b071fa2acbbcb46d823f9dd"
+  },
+  "cliente": "alex.chavez@email.com",
+  "sku_producto": "LAP-DELL-XPS13",
+  "calificacion": 5,
+  "comentario": "Excelente rendimiento y calidad del equipo.",
+  "fecha": {
+    "$date": "2026-11-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b071fa2acbbcb46d823f9de"
+  },
+  "cliente": "diego.avila@email.com",
+  "sku_producto": "MON-LG-27",
+  "calificacion": 4,
+  "comentario": "Buena calidad de imagen y buen desempeño.",
+  "fecha": {
+    "$date": "2026-11-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792a5"
+  },
+  "cliente": "renzo.salas@email.com",
+  "sku_producto": "MON-DELL-32K",
+  "calificacion": 5,
+  "comentario": "La resolución 4K se nota muchísimo, ideal para diseño.",
+  "fecha": {
+    "$date": "2026-11-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792a6"
+  },
+  "cliente": "renzo.salas@email.com",
+  "sku_producto": "TECL-REDR-KUM",
+  "calificacion": 4,
+  "comentario": "Buen teclado mecánico por el precio.",
+  "fecha": {
+    "$date": "2026-11-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792a7"
+  },
+  "cliente": "renzo.salas@email.com",
+  "sku_producto": "HDD-SEAG-2TB",
+  "calificacion": 4,
+  "comentario": "Espacio de sobra para respaldos, funciona sin problemas.",
+  "fecha": {
+    "$date": "2026-11-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792a8"
+  },
+  "cliente": "bruno.herrera@email.com",
+  "sku_producto": "IMP-HP-2775",
+  "calificacion": 3,
+  "comentario": "Imprime bien, pero la tinta se acaba rápido.",
+  "fecha": {
+    "$date": "2026-11-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792a9"
+  },
+  "cliente": "bruno.herrera@email.com",
+  "sku_producto": "LAP-LENO-E14",
+  "calificacion": 5,
+  "comentario": "Muy resistente y la batería dura todo el día.",
+  "fecha": {
+    "$date": "2026-11-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792aa"
+  },
+  "cliente": "valeria.rojas@email.com",
+  "sku_producto": "LAP-APPL-AIRM2",
+  "calificacion": 5,
+  "comentario": "Rápida, silenciosa y con excelente batería.",
+  "fecha": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792ab"
+  },
+  "cliente": "camila.vega@email.com",
+  "sku_producto": "TAB-SAMS-A9",
+  "calificacion": 4,
+  "comentario": "Buena tablet para clases y ver videos.",
+  "fecha": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792ac"
+  },
+  "cliente": "camila.vega@email.com",
+  "sku_producto": "PAR-LOGI-Z313",
+  "calificacion": 4,
+  "comentario": "Buen sonido y los graves se sienten bien.",
+  "fecha": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792ad"
+  },
+  "cliente": "hugo.flores@email.com",
+  "sku_producto": "AUR-SONY-XM5",
+  "calificacion": 2,
+  "comentario": "Buen sonido, pero me resultaron incómodos tras varias horas.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc125f6ed6e51b7792ae"
+  },
+  "cliente": "patricia.nunez@email.com",
+  "sku_producto": "MOU-RAZE-DAV3",
+  "calificacion": 5,
+  "comentario": "Muy preciso y liviano, perfecto para jugar.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e7d"
+  },
+  "cliente": "fernando.diaz@email.com",
+  "sku_producto": "LAP-ASUS-ROG16",
+  "calificacion": 5,
+  "comentario": "Corre todos los juegos en alto sin problemas, muy potente.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e7e"
+  },
+  "cliente": "fernando.diaz@email.com",
+  "sku_producto": "MOU-LOGI-G502",
+  "calificacion": 5,
+  "comentario": "Muy preciso y con muchos botones programables.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e7f"
+  },
+  "cliente": "fernando.diaz@email.com",
+  "sku_producto": "AUR-HYPX-CL2",
+  "calificacion": 4,
+  "comentario": "Cómodos y con buen micrófono, calidad de sonido muy decente.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e80"
+  },
+  "cliente": "ricardo.paredes@email.com",
+  "sku_producto": "MON-ASUS-TUF27",
+  "calificacion": 5,
+  "comentario": "Los 165Hz se sienten muy fluidos, excelente para jugar.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e81"
+  },
+  "cliente": "ricardo.paredes@email.com",
+  "sku_producto": "TECL-CORS-K70",
+  "calificacion": 4,
+  "comentario": "Excelente construcción, aunque el precio es algo alto.",
+  "fecha": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e82"
+  },
+  "cliente": "natalia.quispe@email.com",
+  "sku_producto": "TAB-SAMS-A9",
+  "calificacion": 3,
+  "comentario": "Cumple para lo básico, pero va lenta con varias apps abiertas.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e83"
+  },
+  "cliente": "natalia.quispe@email.com",
+  "sku_producto": "USB-SAND-128",
+  "calificacion": 5,
+  "comentario": "Rápida y muy práctica, la uso todos los días.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e84"
+  },
+  "cliente": "rosa.huaman@email.com",
+  "sku_producto": "ROU-TPLK-AX55",
+  "calificacion": 5,
+  "comentario": "La señal llega a toda la casa, la instalación fue sencilla.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e85"
+  },
+  "cliente": "rosa.huaman@email.com",
+  "sku_producto": "IMP-HP-2775",
+  "calificacion": 2,
+  "comentario": "Se desconecta del wifi seguido y es lenta para imprimir.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e86"
+  },
+  "cliente": "gabriela.soto@email.com",
+  "sku_producto": "LAP-HP-PAV15",
+  "calificacion": 4,
+  "comentario": "Buena relación calidad-precio para estudio y trabajo.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e87"
+  },
+  "cliente": "oscar.vargas@email.com",
+  "sku_producto": "HUB-ANKR-7N1",
+  "calificacion": 5,
+  "comentario": "Solucionó mi falta de puertos, funciona perfecto con mi laptop.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc93ee8e308d5dee1e88"
+  },
+  "cliente": "kevin.mamani@email.com",
+  "sku_producto": "SIL-COUG-ARM1",
+  "calificacion": 4,
+  "comentario": "Muy cómoda para largas sesiones, fácil de armar.",
+  "fecha": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+}]

@@ -1,0 +1,408 @@
+[{
+  "_id": {
+    "$oid": "6b071fc8acbbcb46d823f9df"
+  },
+  "cliente": "alex.chavez@email.com",
+  "productos": [
+    {
+      "sku": "LAP-DELL-XPS13",
+      "cantidad": 1
+    },
+    {
+      "sku": "MON-LG-27",
+      "cantidad": 2
+    },
+    {
+      "sku": "TECL-LOGI-MX",
+      "cantidad": 3
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-11-22T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11db23156096d5cc73665e"
+  },
+  "cliente": "diego.avila@email.com",
+  "productos": [
+    {
+      "sku": "MON-LG-27",
+      "cantidad": 2
+    },
+    {
+      "sku": "TECL-LOGI-MX",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-11-23T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11db23156096d5cc73665f"
+  },
+  "cliente": "maria.lopez@email.com",
+  "productos": [
+    {
+      "sku": "LAP-DELL-XPS13",
+      "cantidad": 2
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-11-24T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11db23156096d5cc736660"
+  },
+  "cliente": "carlos.perez@email.com",
+  "productos": [
+    {
+      "sku": "MON-LG-27",
+      "cantidad": 1
+    },
+    {
+      "sku": "TECL-LOGI-MX",
+      "cantidad": 2
+    },
+    {
+      "sku": "LAP-DELL-XPS13",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ABANDONADO",
+  "fecha_creacion": {
+    "$date": "2026-11-25T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbe6e7cf21a21590cfb8"
+  },
+  "cliente": "valeria.rojas@email.com",
+  "productos": [
+    {
+      "sku": "LAP-APPL-AIRM2",
+      "cantidad": 1
+    },
+    {
+      "sku": "MOU-RAZE-DAV3",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-11-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbe6e7cf21a21590cfb9"
+  },
+  "cliente": "renzo.salas@email.com",
+  "productos": [
+    {
+      "sku": "MON-DELL-32K",
+      "cantidad": 1
+    },
+    {
+      "sku": "TECL-REDR-KUM",
+      "cantidad": 1
+    },
+    {
+      "sku": "HDD-SEAG-2TB",
+      "cantidad": 2
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-11-27T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbe6e7cf21a21590cfba"
+  },
+  "cliente": "camila.vega@email.com",
+  "productos": [
+    {
+      "sku": "TAB-SAMS-A9",
+      "cantidad": 2
+    },
+    {
+      "sku": "PAR-LOGI-Z313",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-11-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbe6e7cf21a21590cfbb"
+  },
+  "cliente": "bruno.herrera@email.com",
+  "productos": [
+    {
+      "sku": "IMP-HP-2775",
+      "cantidad": 1
+    },
+    {
+      "sku": "LAP-LENO-E14",
+      "cantidad": 1
+    },
+    {
+      "sku": "MOU-LOGI-MX3",
+      "cantidad": 1
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-11-28T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbe6e7cf21a21590cfbc"
+  },
+  "cliente": "patricia.nunez@email.com",
+  "productos": [
+    {
+      "sku": "MON-LG-27",
+      "cantidad": 2
+    },
+    {
+      "sku": "TECL-REDR-KUM",
+      "cantidad": 2
+    },
+    {
+      "sku": "MOU-RAZE-DAV3",
+      "cantidad": 2
+    }
+  ],
+  "estado": "ABANDONADO",
+  "fecha_creacion": {
+    "$date": "2026-11-29T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dbe6e7cf21a21590cfbd"
+  },
+  "cliente": "hugo.flores@email.com",
+  "productos": [
+    {
+      "sku": "LAP-APPL-AIRM2",
+      "cantidad": 1
+    },
+    {
+      "sku": "SSD-SAMS-1TB",
+      "cantidad": 1
+    },
+    {
+      "sku": "AUR-SONY-XM5",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-11-30T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe3"
+  },
+  "cliente": "fernando.diaz@email.com",
+  "productos": [
+    {
+      "sku": "LAP-ASUS-ROG16",
+      "cantidad": 1
+    },
+    {
+      "sku": "MOU-LOGI-G502",
+      "cantidad": 1
+    },
+    {
+      "sku": "AUR-HYPX-CL2",
+      "cantidad": 1
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe4"
+  },
+  "cliente": "gabriela.soto@email.com",
+  "productos": [
+    {
+      "sku": "LAP-HP-PAV15",
+      "cantidad": 1
+    },
+    {
+      "sku": "HUB-ANKR-7N1",
+      "cantidad": 1
+    },
+    {
+      "sku": "USB-SAND-128",
+      "cantidad": 3
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe5"
+  },
+  "cliente": "ricardo.paredes@email.com",
+  "productos": [
+    {
+      "sku": "MON-ASUS-TUF27",
+      "cantidad": 2
+    },
+    {
+      "sku": "TECL-CORS-K70",
+      "cantidad": 1
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-12-01T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe6"
+  },
+  "cliente": "daniela.campos@email.com",
+  "productos": [
+    {
+      "sku": "ROU-TPLK-AX55",
+      "cantidad": 1
+    },
+    {
+      "sku": "SIL-COUG-ARM1",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ABANDONADO",
+  "fecha_creacion": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe7"
+  },
+  "cliente": "oscar.vargas@email.com",
+  "productos": [
+    {
+      "sku": "LAP-DELL-XPS13",
+      "cantidad": 1
+    },
+    {
+      "sku": "MON-DELL-32K",
+      "cantidad": 1
+    },
+    {
+      "sku": "HUB-ANKR-7N1",
+      "cantidad": 1
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe8"
+  },
+  "cliente": "natalia.quispe@email.com",
+  "productos": [
+    {
+      "sku": "TAB-SAMS-A9",
+      "cantidad": 1
+    },
+    {
+      "sku": "AUR-SONY-XM5",
+      "cantidad": 1
+    },
+    {
+      "sku": "USB-SAND-128",
+      "cantidad": 2
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-12-02T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efe9"
+  },
+  "cliente": "kevin.mamani@email.com",
+  "productos": [
+    {
+      "sku": "MOU-LOGI-G502",
+      "cantidad": 2
+    },
+    {
+      "sku": "TECL-CORS-K70",
+      "cantidad": 2
+    },
+    {
+      "sku": "SIL-COUG-ARM1",
+      "cantidad": 1
+    },
+    {
+      "sku": "AUR-HYPX-CL2",
+      "cantidad": 2
+    }
+  ],
+  "estado": "ACTIVO",
+  "fecha_creacion": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b11dc7db25c00db0fd3efea"
+  },
+  "cliente": "rosa.huaman@email.com",
+  "productos": [
+    {
+      "sku": "IMP-HP-2775",
+      "cantidad": 1
+    },
+    {
+      "sku": "HDD-SEAG-2TB",
+      "cantidad": 1
+    },
+    {
+      "sku": "ROU-TPLK-AX55",
+      "cantidad": 1
+    }
+  ],
+  "estado": "COMPRADO",
+  "fecha_creacion": {
+    "$date": "2026-12-03T00:00:00.000Z"
+  }
+}]
