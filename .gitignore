@@ -1,0 +1,23 @@
+
+# Credenciales y configuraciones privadas
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.sso
+wallet/
+credentials/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Entornos de desarrollo
+.idea/
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
