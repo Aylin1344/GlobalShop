@@ -23,9 +23,9 @@ nbproject/private/
 *.log
 
 # Datos generados por Hadoop
-hadoop/dfs/
-hadoop/output/
-hadoop/resultados/
+Hadoop/dfs/
+Hadoop/output/
+Hadoop/resultados/
 
 # Sistema operativo
 .DS_Store
